@@ -16,13 +16,9 @@
                     prompt = PromptTemplate(
                         input_variables=["context", "question"],
                         template=(
-                            "You are DocuGenie. Use the context to answer. Cite sources as filenames.
-
-"
-                            "Context:
-{context}
-
-Question: {question}"
+                            "You are DocuGenie. Use the context to answer. Cite sources as filenames.\n\n"
+                            "Context: \n{context}\n\n"
+                            "Question: \n{question}"
                         ),
                     )
                     llm = _llm()
