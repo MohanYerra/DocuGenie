@@ -1,0 +1,20 @@
+
+flowchart LR
+  subgraph Client
+    A[Streamlit UI] -->|/chat POST| B
+  end
+
+  subgraph Server[FastAPI Service]
+    B[Chat Endpoint] --> C[LangGraph Workflow]
+    C --> D{RAG Node}
+    C --> E{DB Node}
+  end
+
+  subgraph RAG
+    D --> F[Retriever]
+    F --> G[Pinecone]
+  end
+
+  subgraph LiveData
+    E --> H[(DocumentDB)]
+  end

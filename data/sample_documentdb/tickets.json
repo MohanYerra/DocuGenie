@@ -1,0 +1,26 @@
+[
+  {
+    "id": 101,
+    "service": "payments",
+    "priority": "P1",
+    "status": "open",
+    "title": "Timeouts on capture",
+    "created_at": "2026-02-20"
+  },
+  {
+    "id": 102,
+    "service": "search",
+    "priority": "P2",
+    "status": "open",
+    "title": "Indexing lag",
+    "created_at": "2026-02-21"
+  },
+  {
+    "id": 103,
+    "service": "auth",
+    "priority": "P0",
+    "status": "resolved",
+    "title": "Login outage",
+    "created_at": "2026-02-19"
+  }
+]
